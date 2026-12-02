@@ -9,8 +9,8 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-01",
- "generado": "2026-12-01 11:46:49",
+ "actualizado": "2026-12-02",
+ "generado": "2026-12-02 11:37:10",
  "noticias": [
   {
    "titulo": "🎭⚽ ¡La cultura, el deporte y la amistad nos unen! ⚽🎭",
