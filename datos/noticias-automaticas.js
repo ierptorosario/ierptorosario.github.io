@@ -9,9 +9,47 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-03",
- "generado": "2026-12-03 15:27:00",
+ "actualizado": "2026-12-06",
+ "generado": "2026-12-06 11:42:40",
  "noticias": [
+  {
+   "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro!",
+   "fecha": "3 de diciembre de 2026",
+   "categoria": "Facebook",
+   "imagen": "assets/img/facebook/auto-122220614186861024-foto-1.jpg",
+   "imagenes": [
+    "assets/img/facebook/auto-122220614186861024-foto-1.jpg",
+    "assets/img/facebook/auto-122220614186861024-foto-2.jpg",
+    "assets/img/facebook/auto-122220614186861024-foto-3.jpg",
+    "assets/img/facebook/auto-122220614186861024-foto-4.jpg",
+    "assets/img/facebook/auto-122220614186861024-foto-5.jpg"
+   ],
+   "fotos": 5,
+   "fotos_descargadas": 5,
+   "video": false,
+   "resumen": "Nuestra Institución Educativa Rural Pto Rosario vivió una emotiva jornada con motivo de nuestra Clausura Escolar 2026, un espacio para celebrar los aprendizajes, reconocer los esfuerzos y compartir la alegría de culmi…",
+   "detalle": "<p>🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro! 💙🎓🎊🎉🎯🤗🙏🏼</p><p>Nuestra Institución Educativa Rural Pto Rosario vivió una emotiva jornada con motivo de nuestra Clausura Escolar 2026, un espacio para celebrar los aprendizajes, reconocer los esfuerzos y compartir la alegría de culminar una etapa más en el camino educativo de nuestros estudiantes.🤗🙏🏼</p><p>La ceremonia estuvo acompañada del desfile de nuestros graduandos de Grado 9.º, grado 5.º y preescolar, tanto de la sede central como de nuestras sedes multigrado, quienes con orgullo y entusiasmo recibieron el reconocimiento por este importante logro. Cada uno representa una historia de esfuerzo, dedicación, sueños y nuevas oportunidades. 🌟</p><p>Durante el evento también realizamos la entrega de diplomas de honor y excelencia, exaltando a los estudiantes que se destacaron por su rendimiento académico, disciplina, compromiso y valores. Felicitamos a todos ellos y a sus familias por este merecido reconocimiento. 🏅📚</p><p>Un momento muy especial fue la entrega de una placa de reconocimiento a los honorables miembros del Consejo Directivo, como muestra de gratitud por su compromiso, gestión y apoyo en el proceso adelantado ante la Secretaría de Educación Departamental para lograr la aprobación de la apertura del grado 11.º a partir del año 2027. Este avance representa un paso muy importante en el crecimiento de nuestra institución y en la posibilidad de brindar continuidad educativa a nuestros jóvenes.</p><p>Expresamos nuestras felicitaciones a los estudiantes graduandos, nuestro agradecimiento a los padres de familia por su confianza y acompañamiento, y a nuestros docentes, directivos y demás integrantes de la comunidad educativa por su compromiso y dedicación durante este año escolar.</p><p>Hoy cerramos un capítulo lleno de aprendizajes, pero también abrimos nuevas puertas y oportunidades para seguir creciendo como institución.</p><p>💙 En nuestra Ier Puerto Rosario los sueños siguen creciendo, la educación avanza y juntos construimos un mejor futuro para nuestros niños, niñas y jóvenes!🎊🎉❤️🙏🏼</p><p>#ierpuertorosario #clausuraescolar2026 #graduaciones2026 #ExcelenciaAcadémica #ReconocimientoEstudiantil #ConsejoDirectivo #grado11 #EducaciónRural #OrgulloInstitucional #ConstruyendoFuturo</p>",
+   "enlace": "https://www.facebook.com/61575830740720/posts/122220614186861024/",
+   "fuente": "Facebook",
+   "demo": false,
+   "publicada": true
+  },
+  {
+   "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro! 💙🎓",
+   "fecha": "3 de diciembre de 2026",
+   "categoria": "Facebook",
+   "imagen": "",
+   "imagenes": [],
+   "fotos": 0,
+   "fotos_descargadas": 0,
+   "video": true,
+   "resumen": "Nuestra Institución Educativa Rural Pto Rosario vivió una emotiva jornada con motivo de nuestra Clausura...",
+   "detalle": "<p>🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro! 💙🎓</p><p>Nuestra Institución Educativa Rural Pto Rosario vivió una emotiva jornada con motivo de nuestra Clausura...</p>",
+   "enlace": "https://www.facebook.com/61575830740720/posts/122220619364861024/",
+   "fuente": "Facebook",
+   "demo": false,
+   "publicada": true
+  },
   {
    "titulo": "🎭⚽ ¡La cultura, el deporte y la amistad nos unen! ⚽🎭",
    "fecha": "7 de noviembre de 2026",
