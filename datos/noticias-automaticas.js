@@ -9,8 +9,8 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-06",
- "generado": "2026-12-06 11:42:40",
+ "actualizado": "2026-12-08",
+ "generado": "2026-12-08 22:49:00",
  "noticias": [
   {
    "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro!",
