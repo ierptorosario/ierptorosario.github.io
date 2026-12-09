@@ -38,8 +38,10 @@ window.CONTENIDO_NOTICIAS_AUTO = {
    "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro! 💙🎓",
    "fecha": "3 de diciembre de 2026",
    "categoria": "Facebook",
-   "imagen": "",
-   "imagenes": [],
+   "imagen": "assets/img/facebook/auto-122220619364861024-portada.jpg",
+   "imagenes": [
+    "assets/img/facebook/auto-122220619364861024-portada.jpg"
+   ],
    "fotos": 0,
    "fotos_descargadas": 0,
    "video": true,

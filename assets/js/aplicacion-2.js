@@ -674,7 +674,7 @@
           '<span class="badge badge--ok">' + ico('ver') + ' Publicado</span>' +
           avisoVideo +
           (hay(n.detalle) ? n.detalle : '<p>' + esc(n.resumen || '') + '</p>') +
-          (hay(n.fotos) ? '<p class="detalle__fotos">' + ico('camara') + ' Esta publicación tiene ' + esc(n.fotos) + ' ' + (Number(n.fotos) === 1 ? 'fotografía' : 'fotografías') + ' en la página oficial de Facebook.' + (Number(n.fotos_descargadas) > 0 && Number(n.fotos_descargadas) < Number(n.fotos) ? ' Aquí se muestran ' + esc(n.fotos_descargadas) + '; para verlas todas, abra la publicación en Facebook.' : '') + '</p>' : '') +
+          (Number(n.fotos) > 0 ? '<p class="detalle__fotos">' + ico('camara') + ' Esta publicación tiene ' + esc(n.fotos) + ' ' + (Number(n.fotos) === 1 ? 'fotografía' : 'fotografías') + ' en la página oficial de Facebook.' + (Number(n.fotos_descargadas) > 0 && Number(n.fotos_descargadas) < Number(n.fotos) ? ' Aquí se muestran ' + esc(n.fotos_descargadas) + '; para verlas todas, abra la publicación en Facebook.' : '') + '</p>' : '') +
           (galeriaN.length > 1 ? '<div class="detalle__carrusel noticia__carrusel" data-intervalo="2000" role="group" aria-roledescription="carrusel" aria-label="Todas las fotografías de esta publicación">' +
             galeriaN.map(function (src, k) {
               return '<picture>' + webpFuentes(src, 'assets/img/hero-paisaje.svg') + '<img class="carrusel__img' + (k === 0 ? ' is-activa' : '') + '" src="' + img(src, 'assets/img/hero-paisaje.svg') + '" width="800" height="600" decoding="async" alt="' + esc(limpiarTitulo(n.titulo) || 'Noticia institucional') + ' (foto ' + (k + 1) + ' de ' + galeriaN.length + ')' + '"></picture>';
@@ -683,7 +683,7 @@
           '</div>' : '') +
           enlaceFuente(n.enlace, n.fuente)
         );
-        var marcaN = (hay(n.fotos) ? '<span class="card__fotos">' + ico('camara') + ' ' + esc(n.fotos) + '</span>' : '') +
+        var marcaN = (Number(n.fotos) > 0 ? '<span class="card__fotos">' + ico('camara') + ' ' + esc(n.fotos) + '</span>' : '') +
           (esVideo ? '<span class="card__video">' + ico('video') + ' Video</span>' : '');
         var mediaN;
         if (rotacionN.length > 1) {
@@ -706,7 +706,7 @@
             '<h3>' + esc(limpiarTitulo(n.titulo)) + '</h3>' +
             '<p>' + esc(n.resumen || '') + '</p>' +
             '<div class="card__pie">' +
-              (hay(n.fotos) ? '<span class="noticia__fotos">' + ico('camara') + ' ' + esc(n.fotos) + ' ' + (Number(n.fotos) === 1 ? 'fotografía' : 'fotografías') + '</span>' : '') +
+              (Number(n.fotos) > 0 ? '<span class="noticia__fotos">' + ico('camara') + ' ' + esc(n.fotos) + ' ' + (Number(n.fotos) === 1 ? 'fotografía' : 'fotografías') + '</span>' : '') +
               '<button class="btn btn--ghost btn--sm" type="button" data-modal="' + tplId + '">Leer más ' + ico('flecha') + '</button>' +
             '</div>' +
           '</div></article>';
