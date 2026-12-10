@@ -10,4 +10,4 @@
    publica desde el panel (datos/contenido.js). No borra nada.
    ===================================================================== */
 
-window.CONTENIDO_AUTO = {"version":1,"actualizado":"2026-12-10","generado":"2026-12-10 06:44:12","documentos":[],"galeria":[],"noticias":[]};
+window.CONTENIDO_AUTO = {"version":1,"actualizado":"2026-12-10","generado":"2026-12-10 18:00:24","documentos":[],"galeria":[],"noticias":[]};
