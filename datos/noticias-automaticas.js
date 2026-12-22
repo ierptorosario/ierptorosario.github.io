@@ -10,7 +10,7 @@
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
  "actualizado": "2026-12-22",
- "generado": "2026-12-22 13:36:30",
+ "generado": "2026-12-22 23:00:23",
  "noticias": [
   {
    "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro!",
