@@ -9,9 +9,29 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-22",
- "generado": "2026-12-22 23:00:23",
+ "actualizado": "2026-12-23",
+ "generado": "2026-12-23 22:41:21",
  "noticias": [
+  {
+   "titulo": "🕊️ HASTA SIEMPRE, DON AMABLE MOJOMBOY 🕊️🙏🏼",
+   "fecha": "23 de diciembre de 2026",
+   "categoria": "Facebook",
+   "imagen": "assets/img/facebook/auto-122224086542861024-foto-1.jpg",
+   "imagenes": [
+    "assets/img/facebook/auto-122224086542861024-foto-1.jpg",
+    "assets/img/facebook/auto-122224086542861024-foto-2.jpg",
+    "assets/img/facebook/auto-122224086542861024-foto-3.jpg"
+   ],
+   "fotos": 3,
+   "fotos_descargadas": 3,
+   "video": false,
+   "resumen": "Hoy nuestra comunidad educativa de la Institución Educativa Rural Pto Rosario se viste de tristeza al despedir a don Amable Mojomboy, fundador de nuestra institución, un hombre visionario, líder y soñador que, gracias…",
+   "detalle": "<p>🕊️ HASTA SIEMPRE, DON AMABLE MOJOMBOY 🕊️🙏🏼</p><p>Hoy nuestra comunidad educativa de la Institución Educativa Rural Pto Rosario se viste de tristeza al despedir a don Amable Mojomboy, fundador de nuestra institución, un hombre visionario, líder y soñador que, gracias a su iniciativa, gestión, perseverancia y amor por la educación, hizo posible que este proyecto educativo naciera y creciera para brindar oportunidades a tantas generaciones de niños, niñas y jóvenes.</p><p>Anoche recibimos con profundo pesar la noticia de su fallecimiento. Sin embargo, nos queda la tranquilidad y la inmensa gratitud de haber tenido la oportunidad de rendirle un homenaje en vida, reconocer su invaluable aporte y expresarle personalmente nuestro agradecimiento por haber sembrado aquella semilla que hoy es una institución educativa al servicio de toda una comunidad.</p><p>Don Amable, su liderazgo abrió caminos, su visión hizo posible lo que parecía un sueño y su compromiso dejó una huella imborrable en la historia de nuestra Ier Puerto Rosario Gracias a su iniciativa, hoy muchas generaciones han tenido la oportunidad de formarse, aprender y construir sus proyectos de vida.🙏🏼</p><p>Hoy despedimos al hombre, pero su obra permanece. Su legado seguirá vivo en cada estudiante que llegue a nuestras aulas, en cada docente que comparta sus conocimientos y en cada familia que encuentre en nuestra institución una oportunidad para construir un futuro mejor.❤️🙏🏼</p><p>En nombre de la rectoría, los docentes, estudiantes, padres de familia y toda la comunidad educativa de la IER Puerto Rosario, expresamos nuestras más sentidas condolencias a sus familiares y seres queridos. Nos unimos a su dolor y elevamos nuestras oraciones por su eterno descanso.🙏🏼❤️</p><p>¡Gracias, don Amable, por creer en la educación, por abrir caminos y por sembrar futuro!❤️</p><p>Su nombre y su legado permanecerán por siempre en el corazón y en la historia de la IER Puerto Rosario.🙏🏼❤️</p><p>🕊️ Paz en su tumba y fortaleza para toda su familia.🙏🏼</p><p>#IERPuertoRosario #AmableMojomboy #Fundador #LegadoQuePermanece #Gratitud #EducaciónRural</p>",
+   "enlace": "https://www.facebook.com/61575830740720/posts/122224086542861024/",
+   "fuente": "Facebook",
+   "demo": false,
+   "publicada": true
+  },
   {
    "titulo": "🎓💙 ¡Celebramos los logros, reconocemos el esfuerzo y seguimos construyendo futuro!",
    "fecha": "3 de diciembre de 2026",
