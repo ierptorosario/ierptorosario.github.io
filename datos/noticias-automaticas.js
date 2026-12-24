@@ -9,8 +9,8 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-23",
- "generado": "2026-12-23 23:00:05",
+ "actualizado": "2026-12-24",
+ "generado": "2026-12-24 02:31:21",
  "noticias": [
   {
    "titulo": "🕊️ HASTA SIEMPRE, DON AMABLE MOJOMBOY 🕊️🙏🏼",
