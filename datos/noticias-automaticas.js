@@ -10,7 +10,7 @@
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
  "actualizado": "2026-12-30",
- "generado": "2026-12-30 11:37:15",
+ "generado": "2026-12-30 12:06:02",
  "noticias": [
   {
    "titulo": "🕊️ HASTA SIEMPRE, DON AMABLE MOJOMBOY 🕊️🙏🏼",
