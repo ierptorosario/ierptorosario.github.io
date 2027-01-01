@@ -9,9 +9,25 @@
    ===================================================================== */
 window.CONTENIDO_NOTICIAS_AUTO = {
  "version": 1,
- "actualizado": "2026-12-30",
- "generado": "2026-12-30 23:00:14",
+ "actualizado": "2027-01-01",
+ "generado": "2027-01-01 21:21:10",
  "noticias": [
+  {
+   "titulo": "✨🎄 ¡Feliz Año Nuevo les desea nuestra Ier Puerto Rosario 🎄✨❤️🙏🏼🤗",
+   "fecha": "31 de diciembre de 2026",
+   "categoria": "Facebook",
+   "imagen": "",
+   "imagenes": [],
+   "fotos": 0,
+   "fotos_descargadas": 0,
+   "video": false,
+   "resumen": "Al despedir este año, queremos expresar nuestro agradecimiento a Dios y a cada una de las personas que hicieron parte de nuestra comunidad educativa: estudiantes, padres de familia, docentes, directivos, colaboradores…",
+   "detalle": "<p>✨🎄 ¡Feliz Año Nuevo les desea nuestra Ier Puerto Rosario 🎄✨❤️🙏🏼🤗</p><p>Al despedir este año, queremos expresar nuestro agradecimiento a Dios y a cada una de las personas que hicieron parte de nuestra comunidad educativa: estudiantes, padres de familia, docentes, directivos, colaboradores y amigos de nuestra institución.🙏🏼</p><p>Ha sido un año de aprendizajes, desafíos, esfuerzos y grandes logros. Cada experiencia nos deja enseñanzas y nos recuerda que, cuando trabajamos unidos, con fe, compromiso y esperanza, podemos alcanzar grandes propósitos.</p><p>Hoy cerramos un capítulo y abrimos las puertas a un nuevo año, lleno de oportunidades, sueños por cumplir y nuevos caminos por recorrer. Que nunca nos falten los motivos para sonreír, la fortaleza para superar las dificultades y la voluntad de seguir construyendo un mejor futuro para nuestros niños, niñas y jóvenes.</p><p>Desde nuestra Institución Educativa Rural Pto Rosario deseamos que Dios bendiga abundantemente cada hogar, que reine la salud, el amor, la unión familiar, la prosperidad y la paz. Que el nuevo año llegue cargado de esperanza y muchas bendiciones para todos.</p><p>💙 ¡Gracias por caminar junto a nosotros! Que el 2027 sea un año de grandes oportunidades, nuevos logros y abundantes bendiciones para toda nuestra comunidad educativa.🙏🏼🎯💯❤️</p><p>🥂🎉 ¡Feliz y bendecido Año Nuevo!</p><p>#IERPuertoRosario #FelizAñoNuevo2027 #BendicionesParaTodos #Gratitud #Esperanza #UnidosPorLaEducación #ComunidadEducativa</p>",
+   "enlace": "https://www.facebook.com/61575830740720/posts/122225564612861024/",
+   "fuente": "Facebook",
+   "demo": false,
+   "publicada": true
+  },
   {
    "titulo": "🕊️ HASTA SIEMPRE, DON AMABLE MOJOMBOY 🕊️🙏🏼",
    "fecha": "23 de diciembre de 2026",
